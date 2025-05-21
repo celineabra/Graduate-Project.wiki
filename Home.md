@@ -56,7 +56,7 @@ The primary objective is to evaluate whether life expectancy at birth can be pre
 
 This interactive Jupyter Notebook simulates how key development indicators affect predicted life expectancy using the regression models developed in this study.
 
-[Preview the Notebook on GitHub](https://github.com/celineabra/Graduate-Project/blob/main/Week8_Analysis/JC/Interactive_Life_Expectancy_Simulator.ipynb)  
+[Preview on GitHub](https://github.com/celineabra/Graduate-Project/blob/main/Week8_Analysis/JC/Interactive_Life_Expectancy_Simulator.ipynb)  
 [Open in Google Colab](https://colab.research.google.com/github/celineabra/Graduate-Project/blob/main/Week8_Analysis/JC/Interactive_Life_Expectancy_Simulator.ipynb)
 
 ---
