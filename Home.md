@@ -1,5 +1,3 @@
-
-
 # 698 Culminating Project – Determining the Trends and Most Important World Development Indicators for Life Expectancy at Birth Using World Bank Data
 
 **Authors**: Celine Abrahamian, Joshua Cabal, Namrata Patil, Christopher Yeung  
@@ -13,6 +11,7 @@ May 2025
 - [Abstract](#abstract)  
 - [Introduction](#introduction)  
 - [Research Objective](#research-objective)  
+- [Demo Program: Life Expectancy Simulator](#demo-program-life-expectancy-simulator)  
 - [Methodology](#methodology)  
   - [Data Source and Extraction](#data-source-and-extraction)  
   - [Dataset Preparation](#dataset-preparation)  
@@ -50,6 +49,15 @@ The primary objective is to evaluate whether life expectancy at birth can be pre
 - Identify which indicators (from environmental, socioeconomic, and health categories) are most predictive.
 - Compare the explanatory power of each group.
 - Use clustering to group countries based on development profiles and assess similarities in life expectancy.
+
+---
+
+## Demo Program: Life Expectancy Simulator
+
+This interactive Jupyter Notebook simulates how key development indicators affect predicted life expectancy using the regression models developed in this study.
+
+[Preview the Notebook on GitHub](https://github.com/celineabra/Graduate-Project/blob/main/Week8_Analysis/JC/Interactive_Life_Expectancy_Simulator.ipynb)  
+[Open in Google Colab](https://colab.research.google.com/github/celineabra/Graduate-Project/blob/main/Week8_Analysis/JC/Interactive_Life_Expectancy_Simulator.ipynb)
 
 ---
 
@@ -163,4 +171,3 @@ This study offers a predictive and descriptive understanding of life expectancy 
 - WHO. *World Health Statistics 2022*  
 - Office of Disease Prevention and Health Promotion. *Social Determinants of Health*  
 - MLA Handbook Plus. *Internal Headings and Subheadings*
-
