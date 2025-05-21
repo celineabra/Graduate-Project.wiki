@@ -11,7 +11,6 @@ May 2025
 - [Abstract](#abstract)  
 - [Introduction](#introduction)  
 - [Research Objective](#research-objective)  
-- [Demo Program: Life Expectancy Simulator](#demo-program-life-expectancy-simulator)  
 - [Methodology](#methodology)  
   - [Data Source and Extraction](#data-source-and-extraction)  
   - [Dataset Preparation](#dataset-preparation)  
@@ -21,6 +20,7 @@ May 2025
   - [Exploratory Data Analysis](#exploratory-data-analysis)  
   - [OLS Regression Results](#ols-regression-results)  
   - [K-Means Clustering](#k-means-clustering)  
+- [Interactive Simulator](#interactive-simulator)  
 - [Discussion](#discussion)  
   - [Interpretation](#interpretation)  
   - [Limitations](#limitations)  
@@ -49,15 +49,6 @@ The primary objective is to evaluate whether life expectancy at birth can be pre
 - Identify which indicators (from environmental, socioeconomic, and health categories) are most predictive.
 - Compare the explanatory power of each group.
 - Use clustering to group countries based on development profiles and assess similarities in life expectancy.
-
----
-
-## Demo Program: Life Expectancy Simulator
-
-This interactive Jupyter Notebook simulates how key development indicators affect predicted life expectancy using the regression models developed in this study.
-
-[Preview on GitHub](https://github.com/celineabra/Graduate-Project/blob/main/Week8_Analysis/JC/Interactive_Life_Expectancy_Simulator.ipynb)  
-[Open in Google Colab](https://colab.research.google.com/github/celineabra/Graduate-Project/blob/main/Week8_Analysis/JC/Interactive_Life_Expectancy_Simulator.ipynb)
 
 ---
 
@@ -140,6 +131,15 @@ The health model outperformed others due to close alignment between health indic
 - **Health Clusters**: Strong divide between high and low maternal mortality, TB rates
 
 Cluster movement from 2005 to 2020 showed gradual improvement in most countries’ development indicators and corresponding gains in life expectancy.
+
+---
+
+## Interactive Simulator
+
+We also developed an interactive demo for life expectancy modeling:
+
+**[Launch the Interactive Life Expectancy Simulator in Google Colab](https://colab.research.google.com/github/celineabra/Graduate-Project/blob/main/Week%208_Analysis/JC/Interactive_Life_Expectancy_Simulator.ipynb)**  
+This tool allows users to explore how changes in key indicators (health, socioeconomic, and environmental) may impact predicted life expectancy.
 
 ---
 
