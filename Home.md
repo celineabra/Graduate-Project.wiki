@@ -138,7 +138,8 @@ Cluster movement from 2005 to 2020 showed gradual improvement in most countriesâ
 
 We also developed an interactive demo for life expectancy modeling:
 
-**[Launch the Interactive Life Expectancy Simulator in Google Colab](https://colab.research.google.com/github/celineabra/Graduate-Project/blob/main/Week%208_Analysis/JC/Interactive_Life_Expectancy_Simulator.ipynb)**  
+**(https://colab.research.google.com/github/celineabra/Graduate-Project/blob/main/Week8_Analysis/JC/Interactive_Life_Expectancy_Simulator.ipynb)**  
+
 This tool allows users to explore how changes in key indicators (health, socioeconomic, and environmental) may impact predicted life expectancy.
 
 ---
